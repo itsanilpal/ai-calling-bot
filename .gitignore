@@ -1,0 +1,23 @@
+# Secrets — never commit these
+.env
+*.env
+price_bot_config.txt
+
+# Audio files (generated at runtime)
+audio/
+*.wav
+*.mp3
+
+# Logs & results
+*.log
+call_results.json
+leads.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
